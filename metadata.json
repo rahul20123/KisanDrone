@@ -1,0 +1,8 @@
+{
+  "name": "KisanDrone - Professional Drone Booking",
+  "description": "A comprehensive drone service marketplace for farmers, operators, and administrators with map-based area calculation and AI crop insights.",
+  "requestFramePermissions": [
+    "geolocation",
+    "camera"
+  ]
+}
